@@ -1,0 +1,14 @@
+C:\Users\kutum\source\repos\Dz_threads_CSharp\Dz_threads_CSharp\bin\Debug\net8.0\Dz_threads_CSharp.exe
+C:\Users\kutum\source\repos\Dz_threads_CSharp\Dz_threads_CSharp\bin\Debug\net8.0\Dz_threads_CSharp.deps.json
+C:\Users\kutum\source\repos\Dz_threads_CSharp\Dz_threads_CSharp\bin\Debug\net8.0\Dz_threads_CSharp.runtimeconfig.json
+C:\Users\kutum\source\repos\Dz_threads_CSharp\Dz_threads_CSharp\bin\Debug\net8.0\Dz_threads_CSharp.dll
+C:\Users\kutum\source\repos\Dz_threads_CSharp\Dz_threads_CSharp\bin\Debug\net8.0\Dz_threads_CSharp.pdb
+C:\Users\kutum\source\repos\Dz_threads_CSharp\Dz_threads_CSharp\obj\Debug\net8.0\Dz_threads_CSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kutum\source\repos\Dz_threads_CSharp\Dz_threads_CSharp\obj\Debug\net8.0\Dz_threads_CSharp.AssemblyInfoInputs.cache
+C:\Users\kutum\source\repos\Dz_threads_CSharp\Dz_threads_CSharp\obj\Debug\net8.0\Dz_threads_CSharp.AssemblyInfo.cs
+C:\Users\kutum\source\repos\Dz_threads_CSharp\Dz_threads_CSharp\obj\Debug\net8.0\Dz_threads_CSharp.csproj.CoreCompileInputs.cache
+C:\Users\kutum\source\repos\Dz_threads_CSharp\Dz_threads_CSharp\obj\Debug\net8.0\Dz_threads_CSharp.dll
+C:\Users\kutum\source\repos\Dz_threads_CSharp\Dz_threads_CSharp\obj\Debug\net8.0\refint\Dz_threads_CSharp.dll
+C:\Users\kutum\source\repos\Dz_threads_CSharp\Dz_threads_CSharp\obj\Debug\net8.0\Dz_threads_CSharp.pdb
+C:\Users\kutum\source\repos\Dz_threads_CSharp\Dz_threads_CSharp\obj\Debug\net8.0\Dz_threads_CSharp.genruntimeconfig.cache
+C:\Users\kutum\source\repos\Dz_threads_CSharp\Dz_threads_CSharp\obj\Debug\net8.0\ref\Dz_threads_CSharp.dll
